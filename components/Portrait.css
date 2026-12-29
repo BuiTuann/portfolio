@@ -1,0 +1,20 @@
+.portrait-wrap.id-hero { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2rem; width: 100%; height: auto; aspect-ratio: auto; }
+.id-anchor { perspective: 900px; }
+.id-swing { transform-origin: 50% 0; display: flex; flex-direction: column; align-items: center; }
+.id-strap { width: 26px; height: 90px; background: linear-gradient(90deg, #2a3270, #7b8cff 50%, #2a3270); }
+.id-clip { width: 44px; height: 18px; margin-bottom: -7px; border-radius: 5px; background: #c9ccd6; position: relative; z-index: 1; }
+.id-card { width: clamp(220px, 24vw, 290px); padding: 18px 14px 16px; border-radius: 18px; background: #f7f7fb; color: #14152a; text-align: center; box-shadow: 0 30px 60px rgba(0,0,0,.45); cursor: grab; touch-action: pan-y; user-select: none; }
+.id-card:active { cursor: grabbing; }
+.id-card img, .id-empty { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; margin-bottom: 12px; pointer-events: none; }
+.id-empty { display: grid; place-items: center; background: #dfe1ee; }
+.id-card strong { display: block; font-size: 1.25rem; }
+.id-card span { font-size: .85rem; opacity: .7; }
+.id-typing { min-width: 21ch; min-height: 1.4em; margin: 0; font-size: clamp(1.3rem, 2.2vw, 2rem); font-weight: 600; white-space: nowrap; }
+.id-typing i { display: inline-block; width: 2px; height: 1em; margin-left: 3px; vertical-align: -.12em; background: #ffb48a; animation: id-blink 1s steps(1) infinite; }
+@keyframes id-blink { 50% { opacity: 0; } }
+
+/* lanyard on a peg, shadow cast on an invisible wall */
+.id-anchor { position: relative; padding-top: 10px; }
+.id-peg { position: absolute; top: 0; left: 50%; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, #9a9eae 45%, #3c3f4d); box-shadow: 6px 9px 8px rgba(0,0,0,.5); z-index: 2; }
+.id-swing { filter: drop-shadow(22px 26px 16px rgba(0,0,0,.5)); }
+.id-lanyard { display: block; margin-bottom: -8px; position: relative; z-index: 1; }

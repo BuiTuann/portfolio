@@ -14,15 +14,16 @@ function Blob() {
   useFrame((s, dt) => {
     const t = window.scrollY / window.innerHeight;
     const m = ref.current;
-    const w = s.viewport.width, side = t < 0.5 ? w * 0.25 : Math.floor(t + 0.5) % 2 ? -w * 0.28 : w * 0.28; // hero: glows behind the photo
+    const w = s.viewport.width, side = Math.floor(t + 0.5) % 2 ? -w * 0.28 : w * 0.28;
     m.rotation.y += dt * 0.15;
     m.position.x = lerp(m.position.x, s.pointer.x * 0.5 + side, 0.04);
     m.position.y = lerp(m.position.y, s.pointer.y * 0.35, 0.05);
-    m.scale.setScalar(lerp(m.scale.x, t < 0.5 ? 1.5 : 0.9, 0.04));
+    m.scale.setScalar(lerp(m.scale.x, t < 0.5 ? 0 : 0.9, 0.08)); // hidden in the hero
+    m.visible = m.scale.x > 0.02;
   });
   return (
     <Float speed={1.5} floatIntensity={1.2}>
-      <mesh ref={ref}>
+      <mesh ref={ref} scale={0} visible={false}>
         <icosahedronGeometry args={[1, 64]} />
         <MeshDistortMaterial color="#7B8CFF" distort={0.45} speed={2} roughness={0.12} metalness={0.9} />
       </mesh>
@@ -87,7 +88,7 @@ export default function Scene({ onReady, dim }: { onReady: () => void; dim: bool
               <Lightformer form="rect" intensity={3} position={[-4, 0, 2]} rotation-y={Math.PI / 2} scale={[6, 6, 1]} color="#7B8CFF" />
               <Lightformer form="rect" intensity={2} position={[4, -2, 2]} rotation-y={-Math.PI / 2} scale={[6, 3, 1]} color="#ffffff" />
             </Environment>
-            <Blob />
+          
             <Dust />
             <Effects />
           </Suspense>

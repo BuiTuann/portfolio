@@ -19,19 +19,23 @@ type Input = {
 const projectList: Input[] = [
   // ---- the 5 featured projects (shown on the home page) ----
   {
+    title: "Atelier", live: "https://atelier-eta-black.vercel.app/", tags: "Website, Class schedule", year: "2026", featured: true,
+    client: "Interior Design Studio",
+    blurb: "A minimalist digital showcase for an interior design studio, combining elegant typography, immersive visuals and thoughtful layouts to bring its creative vision to life.",
+  },
+  {
     title: "Vietnam Top Team", live: "https://topteam.vercel.app/", tags: "Website, Class schedule", year: "2026", featured: true,
     client: "MMA academy, Hanoi",
     blurb: "A bold website for a Hanoi MMA, BJJ and Muay Thai academy, with programs, pricing, a class schedule and a free-trial sign-up.",
   },
   {
-    title: "Youtube", live: "https://www.youtube.com/", tags: "Website, Class schedule", year: "2026", featured: true,
-    client: "MMA academy, Hanoi",
-    blurb: "A bold website for a Hanoi MMA, BJJ and Muay Thai academy, with programs, pricing, a class schedule and a free-trial sign-up.",
+    title: "English Academy", live: "https://ielts-topaz-delta.vercel.app/", tags: "Website, Class schedule", year: "2026", featured: true,
+    client: "English Academy, Hanoi",
+    blurb: "A modern website for a Hanoi-based English academy, showcasing its courses, class schedules and learning programs, with clear pricing and an easy free-trial registration experience.",
   },
-  { title: "Project 3", live: "", tags: "Website", year: "2026", featured: true },
-  { title: "Project 4", live: "", tags: "Website", year: "2026", featured: true },
-  { title: "Project 5", live: "", tags: "Website", year: "2026", featured: true },
-  { title: "Project 6", live: "", tags: "Website", year: "2026", featured: true }
+  { title: "Coming Soon", live: "", tags: "Website", year: "2026", featured: true },
+  { title: "Coming Soon", live: "", tags: "Website", year: "2026", featured: true },
+  { title: "Coming Soon", live: "", tags: "Website", year: "2026", featured: true }
 
   // ---- more work (shown only on the All work page). Copy this template: ----
   // { title: "Business name", live: "https://their-site.com", tags: "Website", year: "2026" },
