@@ -17,7 +17,7 @@ const points = [
   "Design first, pay later",
 ];
 const icons = [Zap, ShieldCheck, Wallet];
-const stats = [["2+", "Years experience"], ["4", "Projects"], ["0", "Clients"]];
+const stats = [["2+", "Years experience"], ["4", "Projects"], ["2", "Clients"]];
 
 export default function Home() {
   const ready = useReady();
